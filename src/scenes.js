@@ -146,8 +146,8 @@ export function initHero(canvas, { brand = 'TITAN', reduced = false } = {}) {
   const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   const dot = document.createElement('canvas'); dot.width = dot.height = 32;
   const dg = dot.getContext('2d'); const rg = dg.createRadialGradient(16, 16, 0, 16, 16, 16);
-  rg.addColorStop(0, 'rgba(255,240,200,1)'); rg.addColorStop(1, 'rgba(255,240,200,0)'); dg.fillStyle = rg; dg.fillRect(0, 0, 32, 32);
-  const points = new THREE.Points(pg, new THREE.PointsMaterial({ size: 0.07, map: new THREE.CanvasTexture(dot), transparent: true, opacity: 0.55, depthWrite: false, color: 0xf3d48a, blending: THREE.AdditiveBlending }));
+  rg.addColorStop(0, 'rgba(255,255,255,1)'); rg.addColorStop(1, 'rgba(255,255,255,0)'); dg.fillStyle = rg; dg.fillRect(0, 0, 32, 32);
+  const points = new THREE.Points(pg, new THREE.PointsMaterial({ size: 0.07, map: new THREE.CanvasTexture(dot), transparent: true, opacity: 0.6, depthWrite: false, color: 0xc4952f }));
   scene.add(points);
 
   let w = 0, h = 0, baseX = 0, baseY = 0, scale = 1;
@@ -253,7 +253,7 @@ export function initLift(canvas, { brand = 'TITAN', onWeight } = {}) {
   scene.add(bar);
 
   // floor with soft shadow + gold glow
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.55 }));
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.28, color: 0x3a2a10 }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
   const glowC = document.createElement('canvas'); glowC.width = glowC.height = 128;
   const gg = glowC.getContext('2d'); const gr = gg.createRadialGradient(64, 64, 0, 64, 64, 64);
@@ -264,7 +264,7 @@ export function initLift(canvas, { brand = 'TITAN', onWeight } = {}) {
   const key = new THREE.SpotLight(0xfff0d0, 120, 30, Math.PI / 5, 0.6, 1.4);
   key.position.set(2, 9, 5); key.castShadow = true; key.shadow.mapSize.set(1024, 1024); scene.add(key);
   const rim = new THREE.PointLight(GOLD, 50, 25); rim.position.set(-5, 3, -4); scene.add(rim);
-  scene.add(new THREE.AmbientLight(0xffffff, 0.12));
+  scene.add(new THREE.AmbientLight(0xffffff, 0.35));
 
   let progress = 0, shown = 0, w = 0, h = 0, camR = 11;
   function resize() {

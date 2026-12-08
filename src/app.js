@@ -57,22 +57,24 @@ function openWA(text) {
   if (!win) location.href = url; // popup blocked → same tab
 }
 
-// Static links (topbar, float, footer, hero trial, programs)
-document.addEventListener('click', e => {
-  const a = e.target.closest('[data-wa]');
-  if (!a) return;
-  e.preventDefault();
+// Every [data-wa] link: build the message at click time and keep the link's
+// default behaviour (opens wa.me natively - most reliable on phones, no popup blockers).
+function messageFor(a) {
   const type = a.dataset.wa;
-  if (type === 'trial') openWA(trialMsg());
-  else if (type === 'program') openWA(programMsg(a.dataset.program));
-  else if (type === 'plan') {
-    const plan = C.plans.find(p => p.id === a.dataset.plan);
-    openWA(planMessage(plan, state.months));
-  } else if (type === 'class') openWA(classMsg(a.dataset.day, JSON.parse(a.dataset.cls)));
-  else openWA(generalMsg());
+  if (type === 'trial') return trialMsg();
+  if (type === 'program') return programMsg(a.dataset.program);
+  if (type === 'plan') return planMessage(C.plans.find(p => p.id === a.dataset.plan), state.months);
+  if (type === 'class') return classMsg(a.dataset.day, JSON.parse(a.dataset.cls));
+  return generalMsg();
+}
+const setWA = a => { a.href = waLink(messageFor(a)); a.target = '_blank'; a.rel = 'noopener'; };
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-wa]');
+  if (!a) return;
+  setWA(a);
+  toast('Opening WhatsApp…');
 });
-// real hrefs too, so long-press / copy link works
-$$('[data-wa="general"]').forEach(a => { a.href = waLink(generalMsg()); a.target = '_blank'; a.rel = 'noopener'; });
+const prepWA = () => $$('a[data-wa]').forEach(setWA);
 
 /* ------------------------------------------------------------------ */
 /* Config → DOM                                                        */
@@ -143,6 +145,7 @@ dEl.addEventListener('click', e => {
   movePill(); renderPrices(true);
 });
 renderPrices(false);
+prepWA();
 requestAnimationFrame(movePill);
 window.addEventListener('resize', movePill);
 document.fonts && document.fonts.ready.then(movePill);
@@ -170,9 +173,10 @@ $('#dayTabs').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   activeDay = b.dataset.d;
   $$('#dayTabs button').forEach(x => x.setAttribute('aria-selected', x === b));
-  renderDay();
+  renderDay(); prepWA();
 });
 renderDay();
+prepWA();
 
 /* ------------------------------------------------------------------ */
 /* Trial form → WhatsApp                                               */
