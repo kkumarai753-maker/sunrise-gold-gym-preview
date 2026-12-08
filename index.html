@@ -3,55 +3,365 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#090a0c">
-  <meta name="description" content="Sunrise Gold Gym — premium strength, conditioning and recovery in Nagpur.">
-  <title>Sunrise Gold Gym | Strength. Discipline. Results.</title>
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="description" content="Premium strength, conditioning and personal training club. Choose your membership and join instantly on WhatsApp.">
+  <title>Titan Fitness Club | Forge Your Strongest Self</title>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <style>
-    :root{--black:#070809;--panel:#111315;--soft:#191c1f;--gold:#e8b94f;--gold2:#fff0b0;--text:#f6f2e8;--muted:#aaa79f;--line:rgba(255,255,255,.12);--max:1180px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--black);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6;overflow-x:hidden}body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}.container{width:min(var(--max),calc(100% - 40px));margin:auto}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:800}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Impact,Haettenschweiler,'Arial Narrow Bold',sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.92}h2{font-size:clamp(3rem,7vw,6.4rem);margin-bottom:24px}.gold{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border:1px solid var(--line);text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:900;transition:.25s;background:transparent;color:var(--text)}.btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--gold);outline:none}.btn-primary{background:var(--gold);color:#111;border-color:var(--gold)}.btn-primary:hover{background:var(--gold2)}.skip{position:fixed;top:-100px;left:20px;z-index:1000;background:var(--gold);color:#000;padding:10px}.skip:focus{top:10px}
-    .notice{height:34px;display:flex;align-items:center;justify-content:center;background:#0e1012;border-bottom:1px solid var(--line);font-size:.62rem;letter-spacing:.15em;color:var(--muted);text-align:center;padding:0 12px}.header{height:74px;position:sticky;top:0;z-index:50;background:rgba(7,8,9,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:1000;letter-spacing:.08em;line-height:.9}.brand-mark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:1.2rem;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;font-size:.55rem;color:var(--gold);letter-spacing:.22em;margin-top:6px}.nav-links{display:flex;align-items:center;gap:28px;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.nav-links a:hover{color:var(--gold)}.menu{display:none;background:none;border:0;color:#fff;font-size:1.5rem}
-    .hero{min-height:calc(100vh - 108px);position:relative;display:flex;align-items:flex-end;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.45) 52%,rgba(0,0,0,.18)),url('assets/gym-interior.png') center/cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--black),transparent 28%)}.hero-content{position:relative;z-index:2;padding:90px 0 80px}.hero h1{font-size:clamp(5rem,13vw,11rem);max-width:920px;margin:22px 0}.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1px var(--text)}.hero p{max-width:560px;color:#d8d4cb;font-size:1.06rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.stats{position:relative;z-index:3;margin-top:-1px;border-bottom:1px solid var(--line)}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:30px 24px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font-family:Impact,sans-serif;font-size:2.3rem;color:var(--gold);display:block}.stat span{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
-    section{padding:110px 0}.split{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}.copy{color:var(--muted);max-width:570px}.image-card{min-height:590px;position:relative;background:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1100&q=85') center/cover}.image-card:after{content:"TRAIN WITH INTENT";position:absolute;right:-32px;bottom:45px;background:var(--gold);color:#111;padding:18px 28px;font-weight:1000;letter-spacing:.12em;font-size:.75rem}.promise{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);margin-top:35px}.promise div{background:var(--black);padding:22px}.promise b{display:block;color:var(--gold);font-size:1.4rem}.promise span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
-    .programs{background:#0d0f11}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}.section-head h2{margin:12px 0 0}.section-head p{max-width:420px;color:var(--muted)}.program-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.program{min-height:430px;position:relative;overflow:hidden;border:1px solid var(--line);background-size:cover;background-position:center}.program:nth-child(1){background-image:linear-gradient(0deg,rgba(0,0,0,.92),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=80')}.program:nth-child(2){background-image:linear-gradient(0deg,rgba(0,0,0,.92),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=700&q=80')}.program:nth-child(3){background-image:linear-gradient(0deg,rgba(0,0,0,.92),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80')}.program:nth-child(4){background-image:linear-gradient(0deg,rgba(0,0,0,.92),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80')}.program div{position:absolute;inset:auto 0 0;padding:26px;transform:translateY(54px);transition:.35s}.program:hover div{transform:none}.program i{color:var(--gold);font-style:normal;font-size:.7rem;letter-spacing:.16em}.program h3{font-size:1.7rem;margin:8px 0}.program p{font-size:.83rem;color:#cbc7be;opacity:0;transition:.35s}.program:hover p{opacity:1}
-    .membership{background:linear-gradient(135deg,#121416,#070809)}.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.plan{padding:38px;border:1px solid var(--line);background:rgba(255,255,255,.025);position:relative}.plan.featured{border-color:var(--gold);transform:translateY(-14px);background:linear-gradient(145deg,rgba(232,185,79,.15),rgba(255,255,255,.02))}.badge{position:absolute;top:0;right:0;background:var(--gold);color:#111;padding:7px 13px;font-size:.62rem;font-weight:900;letter-spacing:.1em}.plan h3{font-size:1.55rem}.price{font-family:Impact,sans-serif;font-size:3.4rem;color:var(--gold);line-height:1}.price small{font:500 .75rem Inter;color:var(--muted)}.plan ul{list-style:none;padding:0;margin:28px 0}.plan li{padding:10px 0;border-bottom:1px solid var(--line);color:#d1cdc5;font-size:.88rem}.plan li:before{content:"✓";color:var(--gold);margin-right:10px}
-    .club-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}.club-photo{background-size:cover;background-position:center;min-height:200px}.club-photo:first-child{grid-row:1/3;background-image:url('https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=1200&q=85')}.club-photo:nth-child(2){grid-column:2/4;background-image:url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1000&q=80')}.club-photo:nth-child(3){background-image:url('https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=600&q=80')}.club-photo:nth-child(4){background-image:url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=600&q=80')}
-    .contact{padding-bottom:0}.contact-wrap{display:grid;grid-template-columns:.85fr 1.15fr;background:var(--panel);border:1px solid var(--line)}.contact-copy{padding:55px;background:linear-gradient(145deg,rgba(232,185,79,.12),transparent)}.contact-copy h2{font-size:clamp(3rem,6vw,5rem)}.contact-points{margin-top:35px;display:grid;gap:20px}.contact-points span{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.12em}.form{padding:55px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}.field input,.field select,.field textarea{width:100%;background:#090a0b;border:1px solid var(--line);color:#fff;padding:14px;border-radius:0}.field input:focus,.field select:focus,.field textarea:focus{outline:1px solid var(--gold);border-color:var(--gold)}.form-status{grid-column:1/-1;color:var(--gold);min-height:24px;font-size:.85rem}.footer{margin-top:90px;border-top:1px solid var(--line);padding:45px 0}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer p{margin:0;color:var(--muted);font-size:.75rem}.social{display:flex;gap:18px;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em}.reveal{opacity:0;transform:translateY(30px);transition:.75s}.reveal.visible{opacity:1;transform:none}
-    .modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.85);display:none;place-items:center;padding:20px}.modal.open{display:grid}.modal-box{width:min(900px,100%);aspect-ratio:16/9;background:radial-gradient(circle at 70% 20%,#4c3c15,#0a0b0d 55%);border:1px solid var(--gold);display:grid;place-items:center;text-align:center;position:relative}.modal-box h3{font-family:Impact,sans-serif;font-size:clamp(2rem,6vw,5rem);margin:0}.close{position:absolute;right:15px;top:15px;background:none;border:1px solid var(--line);color:#fff;width:42px;height:42px;font-size:1.2rem}
-    @media(max-width:900px){.nav-links{position:fixed;inset:74px 0 auto;background:#0a0b0c;display:none;flex-direction:column;align-items:flex-start;padding:35px 20px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu{display:block}.nav-links .btn{width:100%}.stat-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.split,.contact-wrap{grid-template-columns:1fr}.image-card{min-height:440px}.program-grid{grid-template-columns:1fr 1fr}.plan-grid{grid-template-columns:1fr}.plan.featured{transform:none}.club-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.club-photo:first-child{grid-row:auto;grid-column:1/-1}.club-photo:nth-child(2){grid-column:1/-1}.section-head{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){.container{width:min(100% - 28px,var(--max))}.notice{font-size:.52rem}.hero-content{padding:70px 0}.hero h1{font-size:4.4rem}.stat{padding:24px 12px}.stat strong{font-size:1.8rem}section{padding:80px 0}.program-grid{grid-template-columns:1fr}.program{min-height:360px}.program div{transform:none}.program p{opacity:1}.contact-copy,.form{padding:30px 22px}.form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-row{align-items:flex-start;flex-direction:column}.image-card:after{right:0}.club-grid{display:block}.club-photo{margin-bottom:10px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
-  </style>
+  <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/gym-interior.png" as="image">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Cpath d='M14 24h6v16h-6zM44 24h6v16h-6zM9 28h5v8H9zM50 28h5v8h-5zM20 30h24v4H20z' fill='%23e3b553'/%3E%3C/svg%3E">
 </head>
-<body>
+<body class="is-loading">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="notice">PORTFOLIO PREVIEW · SUNRISE GOLD GYM · NAGPUR</div>
-  <header class="header"><div class="container nav">
-    <a class="brand" href="#home"><span class="brand-mark"><span>✦</span></span><span>SUNRISE<br>GOLD GYM<small>RISE STRONGER</small></span></a>
-    <button class="menu" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
-    <nav id="navLinks" class="nav-links" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#programs">Programs</a><a href="#membership">Membership</a><a href="#club">The club</a><a href="#contact">Contact</a><a class="btn btn-primary" href="#contact">Book a tour</a></nav>
-  </div></header>
+
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <svg class="loader-plate" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" /><circle cx="50" cy="50" r="30" /><circle cx="50" cy="50" r="9" /></svg>
+      <div class="loader-count"><span id="loaderNum">0</span><small>KG</small></div>
+      <div class="loader-brand" data-cfg="brand">TITAN</div>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-row">
+      <span><svg class="ic"><use href="#i-bolt"/></svg> Transform your body. Elevate your life.</span>
+      <div class="topbar-right">
+        <a href="#" data-wa="general"><svg class="ic"><use href="#i-wa"/></svg> <span data-cfg="phoneDisplay">+91 99999 99999</span></a>
+        <span class="hide-sm"><svg class="ic"><use href="#i-clock"/></svg> <span data-cfg="hours0">Mon – Sat · 5:00 AM – 11:00 PM</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 44 13.5v21L24 46 4 34.5v-21Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 19h4v10h-4zM31 19h4v10h-4zM10 21.5h3v5h-3zM35 21.5h3v5h-3zM17 22.5h14v3H17z" fill="currentColor"/></svg></span>
+        <span class="brand-text"><b data-cfg="brand">TITAN</b><small data-cfg="brandSub">FITNESS CLUB</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#membership">Membership</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-gold nav-cta" href="#membership">Join Now</a>
+      </nav>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    </div>
+  </header>
+
   <main id="main">
-    <section id="home" class="hero"><div class="container hero-content"><div class="eyebrow">Nagpur's premium training experience</div><h1>Built for <span>your best.</span></h1><p>Serious training, expert coaching and considered recovery—inside a club designed to make consistency feel inevitable.</p><div class="hero-actions"><a class="btn btn-primary" href="#membership">Explore membership</a><button class="btn" id="filmBtn">Watch club film ▶</button></div></div></section>
-    <div class="stats"><div class="container stat-grid"><div class="stat"><strong>15K+</strong><span>sq. ft. training floor</span></div><div class="stat"><strong>40+</strong><span>premium stations</span></div><div class="stat"><strong>06</strong><span>training disciplines</span></div><div class="stat"><strong>7 DAYS</strong><span>open every week</span></div></div></div>
-    <section id="experience"><div class="container split reveal"><div><div class="eyebrow">The Sunrise standard</div><h2>A club that raises <span class="gold">your standard.</span></h2><p class="copy">From your first assessment to every progressive programme, the experience is personal, precise and built around sustainable progress. Train without noise. Recover with purpose. Leave stronger.</p><div class="promise"><div><b>01</b><span>Personal coaching</span></div><div><b>02</b><span>Performance zones</span></div><div><b>03</b><span>Smart programming</span></div><div><b>04</b><span>Recovery support</span></div></div></div><div class="image-card" role="img" aria-label="Athlete training with battle ropes"></div></div></section>
-    <section id="programs" class="programs"><div class="container"><div class="section-head reveal"><div><div class="eyebrow">Train your way</div><h2>Disciplines</h2></div><p>Choose a focused pathway or combine disciplines with a coach to create the right programme for your goal.</p></div><div class="program-grid reveal"><article class="program"><div><i>01 / BUILD</i><h3>Strength & Conditioning</h3><p>Progressive training for real-world strength, movement and athletic capacity.</p></div></article><article class="program"><div><i>02 / PERFORM</i><h3>Functional Training</h3><p>Coach-led sessions that sharpen endurance, mobility and total-body power.</p></div></article><article class="program"><div><i>03 / MOVE</i><h3>Yoga & Mobility</h3><p>Restore range, control and calm with guided mobility and mindful movement.</p></div></article><article class="program"><div><i>04 / TRANSFORM</i><h3>Personal Coaching</h3><p>One-to-one assessments, programming and accountability that keep you moving.</p></div></article></div></div></section>
-    <section id="membership" class="membership"><div class="container"><div class="section-head reveal"><div><div class="eyebrow">Memberships</div><h2>Choose your <span class="gold">commitment.</span></h2></div><p>Clear options. Premium facilities. A welcoming team ready to help you start well.</p></div><div class="plan-grid reveal"><article class="plan"><h3>Essential</h3><div class="price">₹2,499 <small>/ month</small></div><ul><li>Full gym floor access</li><li>Fitness assessment</li><li>Locker access</li><li>Member app</li></ul><a class="btn" href="#contact" data-plan="Essential">Enquire now</a></article><article class="plan featured"><span class="badge">MOST POPULAR</span><h3>Performance</h3><div class="price">₹4,499 <small>/ month</small></div><ul><li>Everything in Essential</li><li>Group training sessions</li><li>Monthly coach review</li><li>Recovery zone access</li></ul><a class="btn btn-primary" href="#contact" data-plan="Performance">Start your journey</a></article><article class="plan"><h3>Elite Coaching</h3><div class="price">Custom</div><ul><li>Everything in Performance</li><li>Dedicated personal coach</li><li>Individual programme</li><li>Nutrition guidance</li></ul><a class="btn" href="#contact" data-plan="Elite Coaching">Speak to a coach</a></article></div></div></section>
-    <section id="club"><div class="container"><div class="section-head reveal"><div><div class="eyebrow">Inside the club</div><h2>Made to <span class="gold">move you.</span></h2></div><p>Purpose-built zones, world-class equipment and an atmosphere that keeps your focus exactly where it belongs.</p></div><div class="club-grid reveal"><div class="club-photo" role="img" aria-label="Premium gym interior"></div><div class="club-photo" role="img" aria-label="Strength training floor"></div><div class="club-photo" role="img" aria-label="Personal training"></div><div class="club-photo" role="img" aria-label="Free weights zone"></div></div></div></section>
-    <section id="contact" class="contact"><div class="container contact-wrap reveal"><div class="contact-copy"><div class="eyebrow">Take the first step</div><h2>Come feel the <span class="gold">difference.</span></h2><p class="copy">Tell us what you want from your training. Our team will help you choose the right way to begin.</p><div class="contact-points"><div><span>Location</span><b>Nagpur, Maharashtra</b></div><div><span>Club hours</span><b>Monday–Sunday · 5:30 AM–11:00 PM</b></div><div><span>Response time</span><b>Within one business day</b></div></div></div><form class="form" id="enquiryForm"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div><div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+ ()-]{8,}" required></div><div class="field"><label for="goal">Primary goal</label><select id="goal" name="goal" required><option value="">Select your goal</option><option>Strength & muscle</option><option>Fat loss</option><option>Fitness & stamina</option><option>Mobility & recovery</option><option>Personal coaching</option></select></div><div class="field"><label for="plan">Membership</label><select id="plan" name="plan"><option>Help me choose</option><option>Essential</option><option>Performance</option><option>Elite Coaching</option></select></div><div class="field full"><label for="message">Anything we should know?</label><textarea id="message" name="message" rows="4" placeholder="Tell us about your training experience or preferred visit time"></textarea></div><button class="btn btn-primary field full" type="submit">Request a club tour ↗</button><div class="form-status" id="formStatus" role="status" aria-live="polite"></div></form></div>
-      <footer class="footer"><div class="container footer-row"><a class="brand" href="#home"><span class="brand-mark"><span>✦</span></span><span>SUNRISE<br>GOLD GYM</span></a><p>© 2026 Sunrise Gold Gym. Website preview.</p><div class="social"><a href="#contact">Instagram</a><a href="#contact">Facebook</a><a href="#contact">WhatsApp</a></div></div></footer>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="kicker reveal-up">Premium training · Real results</div>
+          <h1 class="hero-title">
+            <span class="line"><span>Stronger you.</span></span>
+            <span class="line"><span class="gold-text">Better life.</span></span>
+          </h1>
+          <p class="hero-lead reveal-up">World-class equipment, certified coaches and a programme built around <em>you</em>. Pick a membership and start today — right from WhatsApp.</p>
+          <div class="hero-actions reveal-up">
+            <a class="btn btn-gold magnetic" href="#membership">View memberships <svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost magnetic" href="#" data-wa="trial"><svg class="ic"><use href="#i-wa"/></svg> Book free trial</a>
+          </div>
+          <div class="hero-proof reveal-up">
+            <div class="avatars">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=96&h=96&q=70" alt="">
+              <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=96&h=96&q=70" alt="">
+              <img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?auto=format&fit=crop&w=96&h=96&q=70" alt="">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=96&h=96&q=70" alt="">
+            </div>
+            <div><b>1,200+ members</b><span>training with us every week</span></div>
+          </div>
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="badge-ring"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ" textLength="480" lengthAdjust="spacing">YOUR GOALS • OUR MISSION • TRAIN HARD •</textPath></text></svg>
+          <svg class="badge-icon"><use href="#i-dumbbell"/></svg>
+        </div>
+      </div>
+      <a href="#features" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- FEATURES STRIP -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="feature-strip">
+          <div class="feature reveal-up"><svg class="fi"><use href="#i-user"/></svg><h3>1-on-1 Coaching</h3><p>Training plans designed just for you.</p></div>
+          <div class="feature reveal-up"><svg class="fi"><use href="#i-apple"/></svg><h3>Nutrition Guidance</h3><p>Smart diet plans that fuel results.</p></div>
+          <div class="feature reveal-up"><svg class="fi"><use href="#i-chart"/></svg><h3>Progress Tracking</h3><p>Monthly scans and measurable goals.</p></div>
+          <div class="feature reveal-up"><svg class="fi"><use href="#i-chat"/></svg><h3>WhatsApp Support</h3><p>Quick answers from our team.</p></div>
+          <div class="feature reveal-up"><svg class="fi"><use href="#i-cal"/></svg><h3>Flexible Timings</h3><p>Open early, open late, 7 days.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Strength</span><i>✦</i><span>Conditioning</span><i>✦</i><span>HIIT</span><i>✦</i><span>Power Lifting</span><i>✦</i><span>Yoga</span><i>✦</i><span>Boxing</span><i>✦</i><span>Personal Training</span><i>✦</i>
+        <span>Strength</span><i>✦</i><span>Conditioning</span><i>✦</i><span>HIIT</span><i>✦</i><span>Power Lifting</span><i>✦</i><span>Yoga</span><i>✦</i><span>Boxing</span><i>✦</i><span>Personal Training</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal-up" data-tilt>
+          <div class="about-img parallax-img" style="--img:url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1100&q=80')"></div>
+          <div class="about-float">
+            <svg class="ic"><use href="#i-medal"/></svg>
+            <div><b>Certified</b><span>Expert coaching team</span></div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="kicker reveal-up">About the club</div>
+          <h2 class="title reveal-up">We're here to help <span class="serif">you succeed.</span></h2>
+          <p class="muted reveal-up">More than a gym — a premium training club where every rep has a purpose. Our coaches assess where you are, build a plan for where you want to be, and keep you accountable every step of the way. Clean, spacious, fully equipped and built to make consistency feel easy.</p>
+          <div class="stats reveal-up">
+            <div class="stat"><svg class="ic"><use href="#i-medal"/></svg><b data-count="10">0</b><span>+ Years<br>experience</span></div>
+            <div class="stat"><svg class="ic"><use href="#i-user"/></svg><b data-count="1200">0</b><span>+ Happy<br>members</span></div>
+            <div class="stat"><svg class="ic"><use href="#i-dumbbell"/></svg><b data-count="80">0</b><span>+ Premium<br>machines</span></div>
+            <div class="stat"><svg class="ic"><use href="#i-star"/></svg><b data-count="15" data-suffix="K">0</b><span>Sq. ft.<br>training floor</span></div>
+          </div>
+          <a class="btn btn-gold reveal-up magnetic" href="#" data-wa="general">Talk to a coach <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs section" id="programs">
+      <div class="container">
+        <div class="head center">
+          <div class="kicker reveal-up">Our programs</div>
+          <h2 class="title reveal-up">Find the right <span class="serif">plan for you</span></h2>
+        </div>
+        <div class="program-grid">
+          <article class="program reveal-up" data-tilt>
+            <div class="program-img" style="--img:url('https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="program-body"><span class="pi"><svg><use href="#i-muscle"/></svg></span><h3>Muscle Building</h3><p>Build lean muscle with progressive hypertrophy training.</p><a href="#" data-wa="program" data-program="Muscle Building">Enquire <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          </article>
+          <article class="program reveal-up" data-tilt>
+            <div class="program-img" style="--img:url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="program-body"><span class="pi"><svg><use href="#i-flame"/></svg></span><h3>Fat Loss</h3><p>Burn fat, boost metabolism and get visibly leaner.</p><a href="#" data-wa="program" data-program="Fat Loss">Enquire <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          </article>
+          <article class="program reveal-up" data-tilt>
+            <div class="program-img" style="--img:url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="program-body"><span class="pi"><svg><use href="#i-dumbbell"/></svg></span><h3>Strength Training</h3><p>Squat, bench, deadlift — get strong the right way.</p><a href="#" data-wa="program" data-program="Strength Training">Enquire <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          </article>
+          <article class="program reveal-up" data-tilt>
+            <div class="program-img" style="--img:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="program-body"><span class="pi"><svg><use href="#i-bolt"/></svg></span><h3>HIIT & Conditioning</h3><p>High-intensity sessions for engine and endurance.</p><a href="#" data-wa="program" data-program="HIIT & Conditioning">Enquire <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          </article>
+          <article class="program reveal-up" data-tilt>
+            <div class="program-img" style="--img:url('https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="program-body"><span class="pi"><svg><use href="#i-lotus"/></svg></span><h3>Yoga & Mobility</h3><p>Restore range, balance and calm, guided by experts.</p><a href="#" data-wa="program" data-program="Yoga & Mobility">Enquire <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D BARBELL — scroll driven -->
+    <section class="lift" id="lift">
+      <div class="lift-pin">
+        <canvas id="liftCanvas" class="lift-canvas" aria-hidden="true"></canvas>
+        <div class="lift-fallback" aria-hidden="true"></div>
+        <div class="container lift-ui">
+          <div class="lift-copy">
+            <div class="kicker">Your journey</div>
+            <h2 class="title">Progress you can <span class="serif">feel.</span></h2>
+            <ol class="lift-steps">
+              <li class="on"><b>01</b><div><h4>Assess</h4><p>Body scan, posture & strength check.</p></div></li>
+              <li><b>02</b><div><h4>Plan</h4><p>A programme built for your goal.</p></div></li>
+              <li><b>03</b><div><h4>Train</h4><p>Coached sessions, perfect form.</p></div></li>
+              <li><b>04</b><div><h4>Transform</h4><p>Measurable results, every month.</p></div></li>
+            </ol>
+          </div>
+          <div class="lift-meter">
+            <span>On the bar</span>
+            <b><span id="kgNum">20</span><small>KG</small></b>
+            <div class="lift-bar"><i id="kgBar"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section class="membership section" id="membership">
+      <div class="container">
+        <div class="head center">
+          <div class="kicker reveal-up">Membership plans</div>
+          <h2 class="title reveal-up">Choose your <span class="serif">commitment</span></h2>
+          <p class="muted reveal-up">Pick a plan and duration — tap join and you'll be connected on WhatsApp with your plan details ready to send.</p>
+        </div>
+        <div class="duration reveal-up" role="tablist" aria-label="Membership duration" id="durationToggle"></div>
+        <div class="plan-grid" id="planGrid"></div>
+        <details class="compare reveal-up">
+          <summary>Compare all features <svg class="ic"><use href="#i-chev"/></svg></summary>
+          <div class="compare-wrap"><table id="compareTable"></table></div>
+        </details>
+        <p class="plan-note reveal-up"><svg class="ic"><use href="#i-shield"/></svg> No hidden charges · Joining kit included · Freeze membership on request</p>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section class="schedule section" id="schedule">
+      <div class="container schedule-grid">
+        <div>
+          <div class="kicker reveal-up">Class schedule</div>
+          <h2 class="title reveal-up">Train on <span class="serif">your time</span></h2>
+          <p class="muted reveal-up">Coach-led group classes every day of the week. Reserve your spot on WhatsApp.</p>
+          <div class="hours reveal-up" id="hoursList"></div>
+        </div>
+        <div class="schedule-card reveal-up">
+          <div class="day-tabs" id="dayTabs" role="tablist" aria-label="Day"></div>
+          <ul class="class-list" id="classList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="trainers section" id="trainers">
+      <div class="container">
+        <div class="head center">
+          <div class="kicker reveal-up">Meet the coaches</div>
+          <h2 class="title reveal-up">Experts in <span class="serif">your corner</span></h2>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer reveal-up" data-tilt>
+            <div class="trainer-img" style="--img:url('https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="trainer-info"><h3>Rahul S.</h3><span>Head Coach · Strength</span></div>
+          </article>
+          <article class="trainer reveal-up" data-tilt>
+            <div class="trainer-img" style="--img:url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="trainer-info"><h3>Priya K.</h3><span>CrossFit & Conditioning</span></div>
+          </article>
+          <article class="trainer reveal-up" data-tilt>
+            <div class="trainer-img" style="--img:url('https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?auto=format&fit=crop&w=700&q=80')"></div>
+            <div class="trainer-info"><h3>Aman V.</h3><span>Body Transformation</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="head center">
+          <div class="kicker reveal-up">Member stories</div>
+          <h2 class="title reveal-up">Real people. <span class="serif">Real results.</span></h2>
+        </div>
+        <div class="review-grid">
+          <figure class="review reveal-up"><div class="stars">★★★★★</div><blockquote>“The coaches actually care about form and progress. I've never felt this strong or this consistent.”</blockquote><figcaption><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=96&h=96&q=70" alt=""><div><b>Sneha M.</b><span>Performance member</span></div></figcaption></figure>
+          <figure class="review reveal-up"><div class="stars">★★★★★</div><blockquote>“Clean, premium and never overcrowded. Joining on WhatsApp took two minutes.”</blockquote><figcaption><img src="https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?auto=format&fit=crop&w=96&h=96&q=70" alt=""><div><b>Karan T.</b><span>Essential member</span></div></figcaption></figure>
+          <figure class="review reveal-up"><div class="stars">★★★★★</div><blockquote>“My personal trainer built a plan around my schedule. The results speak for themselves.”</blockquote><figcaption><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=96&h=96&q=70" alt=""><div><b>Neha R.</b><span>Elite member</span></div></figcaption></figure>
+        </div>
+        <p class="sample-note">Sample reviews for demo — replace with the client's real member reviews.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="head split-head">
+          <div><div class="kicker reveal-up">Inside the club</div><h2 class="title reveal-up">Made to <span class="serif">move you</span></h2></div>
+          <p class="muted reveal-up">Purpose-built zones, premium equipment and an atmosphere that keeps your focus exactly where it belongs.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="g g1 reveal-up" style="--img:url('https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=1200&q=80')"><span>Cardio deck</span></div>
+          <div class="g g2 reveal-up" style="--img:url('https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=700&q=80')"><span>Free weights</span></div>
+          <div class="g g3 reveal-up" style="--img:url('https://images.unsplash.com/photo-1623874514711-0f321325f318?auto=format&fit=crop&w=1000&q=80')"><span>Strength floor</span></div>
+          <div class="g g4 reveal-up" style="--img:url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=800&q=80')"><span>Power racks</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FREE TRIAL -->
+    <section class="contact section" id="contact">
+      <div class="container contact-card">
+        <div class="contact-copy">
+          <div class="kicker">Take the first step</div>
+          <h2 class="title">Claim your <span class="serif">free trial</span></h2>
+          <p class="muted">Fill this in and we'll open WhatsApp with your details ready — our team replies fast.</p>
+          <ul class="contact-points">
+            <li><svg class="ic"><use href="#i-pin"/></svg><div><span>Location</span><b data-cfg="address">Main Road, City Centre, India</b></div></li>
+            <li><svg class="ic"><use href="#i-wa"/></svg><div><span>WhatsApp</span><b data-cfg="phoneDisplay">+91 99999 99999</b></div></li>
+            <li><svg class="ic"><use href="#i-clock"/></svg><div><span>Timings</span><b id="hoursInline">Mon – Sat · 5 AM – 11 PM</b></div></li>
+          </ul>
+        </div>
+        <form class="form" id="trialForm" novalidate>
+          <div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required placeholder="Full name"></div>
+          <div class="field"><label for="fGoal">Primary goal</label>
+            <select id="fGoal" name="goal" required><option value="">Select your goal</option><option>Muscle building</option><option>Fat loss</option><option>Strength training</option><option>HIIT & conditioning</option><option>Yoga & mobility</option><option>Personal training</option></select></div>
+          <div class="field"><label for="fPlan">Interested plan</label><select id="fPlan" name="plan"><option>Help me choose</option></select></div>
+          <div class="field"><label for="fTime">Preferred time</label>
+            <select id="fTime" name="time"><option>Morning (5 – 10 AM)</option><option>Afternoon (12 – 4 PM)</option><option>Evening (5 – 11 PM)</option></select></div>
+          <div class="field full"><label for="fMsg">Anything we should know? <em>(optional)</em></label><textarea id="fMsg" name="msg" rows="3" placeholder="Experience level, injuries, questions…"></textarea></div>
+          <button class="btn btn-wa full magnetic" type="submit"><svg class="ic"><use href="#i-wa"/></svg> Send on WhatsApp</button>
+          <p class="form-error" id="formError" role="alert"></p>
+        </form>
+      </div>
     </section>
   </main>
-  <div class="modal" id="filmModal" role="dialog" aria-modal="true" aria-labelledby="filmTitle"><div class="modal-box"><button class="close" aria-label="Close film">×</button><div><div class="eyebrow" style="justify-content:center">Sunrise Gold Gym</div><h3 id="filmTitle">Rise stronger.</h3><p>This concept film space is ready for your final gym video.</p></div></div></div>
-  <script>
-    const menu=document.querySelector('.menu'),nav=document.querySelector('.nav-links');
-    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';document.body.classList.toggle('menu-open',open)});
-    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';document.body.classList.remove('menu-open')}));
-    const modal=document.querySelector('#filmModal'),filmBtn=document.querySelector('#filmBtn'),closeBtn=modal.querySelector('.close');
-    const closeModal=()=>{modal.classList.remove('open');filmBtn.focus()};filmBtn.addEventListener('click',()=>{modal.classList.add('open');closeBtn.focus()});closeBtn.addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal()});
-    document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.querySelector('#plan').value=a.dataset.plan}));
-    const form=document.querySelector('#enquiryForm'),status=document.querySelector('#formStatus'),field=n=>form.elements.namedItem(n);form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const name=field('name').value.trim();localStorage.setItem('sunriseGymEnquiry',JSON.stringify({name,phone:field('phone').value,goal:field('goal').value,plan:field('plan').value,date:new Date().toISOString()}));status.textContent=`Thanks, ${name}. Your request is saved in this preview. Connect the final CRM/WhatsApp endpoint before launch.`;form.reset()});
-    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-  </script>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 44 13.5v21L24 46 4 34.5v-21Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 19h4v10h-4zM31 19h4v10h-4zM10 21.5h3v5h-3zM35 21.5h3v5h-3zM17 22.5h14v3H17z" fill="currentColor"/></svg></span><span class="brand-text"><b data-cfg="brand">TITAN</b><small data-cfg="brandSub">FITNESS CLUB</small></span></a>
+        <p class="muted">Helping you build strength, confidence and a lifestyle you love.</p>
+        <div class="socials"><a href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a><a href="#" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a><a href="#" aria-label="YouTube"><svg class="ic"><use href="#i-yt"/></svg></a><a href="#" data-wa="general" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a></div>
+      </div>
+      <div><h4>Quick links</h4><a href="#about">About</a><a href="#programs">Programs</a><a href="#membership">Membership</a><a href="#schedule">Schedule</a><a href="#trainers">Trainers</a></div>
+      <div><h4>Programs</h4><a href="#programs">Muscle Building</a><a href="#programs">Fat Loss</a><a href="#programs">Strength Training</a><a href="#programs">HIIT & Conditioning</a><a href="#programs">Yoga & Mobility</a></div>
+      <div><h4>Contact</h4><p><svg class="ic"><use href="#i-pin"/></svg><span data-cfg="address">Main Road, City Centre, India</span></p><p><svg class="ic"><use href="#i-wa"/></svg><span data-cfg="phoneDisplay">+91 99999 99999</span></p><div id="hoursFooter"></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> <span data-cfg="fullName">Titan Fitness Club</span>. All rights reserved.</span><span>Website demo</span></div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" href="#" data-wa="general" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg><span class="wa-tip">Chat with us</span></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 7c-1.5-1-5-1.3-6.3 1.8C4.3 12 6 18 8.5 20c1.3 1 2.3.5 3.5 0 1.2.5 2.2 1 3.5 0C18 18 19.7 12 18.3 8.8 17 5.7 13.5 6 12 7Zm0 0c0-2 .8-3.5 2.5-4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-4M10 17v-7M14 17v-5M18 17V7M5 9l4-4 4 3 6-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 10h.01M12 10h.01M16 10h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><circle cx="12" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 3h8l-2 6h-4zM12 11.5l.9 1.8 2 .3-1.4 1.4.3 2-1.8-.9-1.8.9.3-2-1.4-1.4 2-.3z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-muscle" viewBox="0 0 24 24"><path d="M4 18c3 2 10 2 14-1 2.5-2 2.5-6-.5-7-2-.7-3.5.3-4.5 1.5L11 7l1.5-2-2-1.5L7 6l2 6c-1.5-.5-3.5 0-5 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 21c4 0 7-2.7 7-6.8 0-4.4-3.6-6.6-4.5-10.2-2 1.4-3.2 3.6-3 6.1C10 9 9.2 7.7 9 6.6 6.6 8.6 5 11.2 5 14.2 5 18.3 8 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 19c-4 0-8-2-9-6 3-1 6 0 9 3 3-3 6-4 9-3-1 4-5 6-9 6Zm0-3c-2-2-2.5-6 0-10 2.5 4 2 8 0 10Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8.5c0-.3.2-.5.5-.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.94 12.94 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.64c-2.05 0-4.03-.55-5.77-1.6l-.41-.24-3.96 1.04 1.06-3.86-.27-.4A10.6 10.6 0 0 1 5.38 16c0-5.87 4.78-10.64 10.66-10.64 5.86 0 10.62 4.77 10.62 10.64s-4.76 10.64-10.62 10.64Zm5.83-7.97c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.15-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.66 0 1.57 1.15 3.09 1.31 3.3.16.21 2.26 3.45 5.47 4.84.77.33 1.36.53 1.83.67.77.25 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z"/></symbol>
+  </svg>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.bundle.js" defer></script>
 </body>
 </html>
