@@ -451,3 +451,11 @@ h1,h2,h3,h4,p{margin:0}
 @media (max-width:640px){
   .hero:before{background:linear-gradient(180deg,rgba(250,247,241,.97) 0%,rgba(250,247,241,.9) 55%,rgba(250,247,241,.35) 85%,var(--bg) 100%)}
 }
+
+/* Refinement pass: solid colour headline, one typeface in headings, quieter surfaces */
+.gold-text{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#a3772a;-webkit-text-fill-color:#a3772a}
+.title .serif{font-family:inherit;font-style:normal;font-weight:inherit;color:#a3772a}
+.hero-badge{display:none}
+.btn-gold{background:#c9a14a;box-shadow:none}
+.btn-gold:hover{background:#b68d39}
+.marquee i{font-style:normal;opacity:.5}
